@@ -43,7 +43,8 @@ namespace Leonardo
 
         /// <summary>
         /// Upload media<br/>
-        /// This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.
+        /// This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.<br/>
+        /// It takes video and audio only. Upload images with [Upload init image](https://docs.leonardo.ai/v1.0/reference/uploadinitimage) (`POST /init-image`) instead: this endpoint does not give a usable image ID.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -66,7 +67,8 @@ namespace Leonardo
         }
         /// <summary>
         /// Upload media<br/>
-        /// This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.
+        /// This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.<br/>
+        /// It takes video and audio only. Upload images with [Upload init image](https://docs.leonardo.ai/v1.0/reference/uploadinitimage) (`POST /init-image`) instead: this endpoint does not give a usable image ID.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -435,7 +437,8 @@ namespace Leonardo
         }
         /// <summary>
         /// Upload media<br/>
-        /// This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.
+        /// This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.<br/>
+        /// It takes video and audio only. Upload images with [Upload init image](https://docs.leonardo.ai/v1.0/reference/uploadinitimage) (`POST /init-image`) instead: this endpoint does not give a usable image ID.
         /// </summary>
         /// <param name="extension">
         /// The file extension of the media file to upload. Supported extensions for video: `mp4`, `mov`. Supported for audio: `mp3`, `wav`.
