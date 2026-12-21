@@ -2224,7 +2224,7 @@
       "post": {
         "tags": ["Media"],
         "summary": "Upload media",
-        "description": "This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.",
+        "description": "This endpoint returns presigned POST credentials to upload a video or audio file directly to S3.\n\nIt takes video and audio only. Upload images with [Upload init image](https://docs.leonardo.ai/v1.0/reference/uploadinitimage) (`POST /init-image`) instead: this endpoint does not give a usable image ID.",
         "operationId": "uploadMedia",
         "requestBody": {
           "content": {
